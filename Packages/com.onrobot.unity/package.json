@@ -1,0 +1,34 @@
+{
+  "name": "com.onrobot.unity",
+  "version": "0.1.0",
+  "displayName": "OnRobot Grippers",
+  "description": "Connect Unity to OnRobot grippers over Modbus TCP through the OnRobot Compute Box, or simulate them with the same API. Build a digital twin of an RG2 or RG6 before the hardware arrives, then switch to Live mode to drive and mirror the real gripper. Includes an RG6 model, an inspector with live status, tests with a mock Modbus server, and a sample scene.",
+  "unity": "6000.6",
+  "unityRelease": "5f1",
+  "documentationUrl": "https://github.com/OnRobot/onrobot-unity#readme",
+  "changelogUrl": "https://github.com/OnRobot/onrobot-unity/blob/main/Packages/com.onrobot.unity/CHANGELOG.md",
+  "licensesUrl": "https://github.com/OnRobot/onrobot-unity/blob/main/LICENSE",
+  "keywords": [
+    "OnRobot",
+    "gripper",
+    "robotics",
+    "Modbus",
+    "digital twin",
+    "simulation",
+    "industrial"
+  ],
+  "author": {
+    "name": "OnRobot",
+    "url": "https://onrobot.com"
+  },
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Gripper Sample",
+      "description": "Scene with the RG6 and an on-screen panel: open, close, set width and force, and switch between Simulated and Live. Requires the Universal Render Pipeline.",
+      "path": "Samples~/GripperSample"
+    }
+  ]
+}
