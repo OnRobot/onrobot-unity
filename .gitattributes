@@ -1,0 +1,15 @@
+# Normalize text files to LF in the repository; Unity reads both.
+* text=auto eol=lf
+
+# Unity YAML assets: never merge line-by-line automatically.
+*.unity    text eol=lf merge=unityyamlmerge
+*.prefab   text eol=lf merge=unityyamlmerge
+*.asset    text eol=lf merge=unityyamlmerge
+*.mat      text eol=lf merge=unityyamlmerge
+*.meta     text eol=lf
+
+# Binary files.
+*.png  binary
+*.jpg  binary
+*.fbx  binary
+*.stl  binary
