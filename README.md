@@ -96,7 +96,7 @@ To work on the package itself, clone this repository and reference the folder in
 About five minutes, no hardware.
 
 **Option A: open the ready-made sample project.** Clone this repository, then in Unity Hub choose **Add > Add
-project from disk** and select `Samples/OnRobotUnitySample`. It opens with the sample scene loaded; press
+project from disk** and select `OnRobotUnitySample`. It opens with the sample scene loaded; press
 **Play**.
 
 **Option B: import the sample into your own project.**
@@ -375,21 +375,21 @@ The project does not use URP. Use a **Universal 3D** project, or convert the mat
 │   ├── Tests/Runtime/                 PlayMode tests against MockModbusServer
 │   ├── Samples~/GripperSample/        sample scene (imported through the Package Manager)
 │   └── Tools~/                        RG6 model and sample scene generators (development only)
-├── Samples/OnRobotUnitySample/        URP project using the package from ../../Packages, sample pre-imported
+├── OnRobotUnitySample/                URP project using the package from ../Packages, sample pre-imported
 └── docs/                              register map, architecture, images
 ```
 
 ### Running the tests
 
-Open `Samples/OnRobotUnitySample`, then **Window > General > Test Runner**. Run **EditMode** and **PlayMode**.
+Open `OnRobotUnitySample`, then **Window > General > Test Runner**. Run **EditMode** and **PlayMode**.
 The sample project lists the package as `testables`, so its tests appear there. No hardware is needed: the
 PlayMode tests start a mock Compute Box on `127.0.0.1`.
 
 From the command line, with the project closed, using the [Unity CLI](https://docs.unity.com/en-us/unity-cli/use-unity-cli):
 
 ```
-unity test Samples/OnRobotUnitySample --mode EditMode
-unity test Samples/OnRobotUnitySample --mode PlayMode
+unity test OnRobotUnitySample --mode EditMode
+unity test OnRobotUnitySample --mode PlayMode
 ```
 
 ## License

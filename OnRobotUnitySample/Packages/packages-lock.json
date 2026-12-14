@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "com.onrobot.unity": {
-      "version": "file:../../../Packages/com.onrobot.unity",
+      "version": "file:../../Packages/com.onrobot.unity",
       "depth": 0,
       "source": "local",
       "dependencies": {
