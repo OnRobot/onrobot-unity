@@ -13,8 +13,8 @@ Coordinate conversion (ROS FLU, right-handed, Z up -> Unity, left-handed, Y up):
     converted axis in Unity.
 
 Unity's OBJ importer mirrors X on import, so vertices are written as (y, z, x);
-after import they land at (-y, z, x). The importer keeps the face order, so the
-winding is reversed to keep faces pointing outward.
+after import they land at (-y, z, x). The importer also reverses the face order
+when it mirrors, so faces are written in the STL's own (outward) winding.
 
 Usage:
     python urdf_to_unity.py <robot.urdf> <mesh_dir> <out_dir> [--driver finger_joint]
@@ -89,9 +89,9 @@ def write_obj(tris, path, name):
             # ROS (x, y, z) written as (y, z, x); Unity's importer mirrors X -> (-y, z, x).
             f.write(f"v {y:.6f} {z:.6f} {x:.6f}\n")
         for a, b, c in faces:
-            # Unity's importer mirrors X but keeps the face order, so reverse the winding to
-            # keep the faces pointing outward.
-            f.write(f"f {a} {c} {b}\n")
+            # (y, z, x) is a rotation of (x, y, z), so the STL winding still points outward here.
+            # Unity's importer reverses the face order when it mirrors X, so keep it as it is.
+            f.write(f"f {a} {b} {c}\n")
     return len(verts), len(faces)
 
 
