@@ -1,0 +1,406 @@
+{
+  "robot": "onrobot_rg6",
+  "root": "base_link",
+  "driver": "finger_joint",
+  "driverLower": 0.0,
+  "driverUpper": 1.1928,
+  "links": [
+    {
+      "name": "base_link",
+      "mesh": "base_link",
+      "color": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588,
+        1.0
+      ]
+    },
+    {
+      "name": "body_link",
+      "mesh": "body_link",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "left_outer_proximal_finger_link",
+      "mesh": "outer_proximal_finger_link",
+      "color": [
+        0.313725490196078,
+        0.247058823529412,
+        0.203921568627451,
+        1.0
+      ]
+    },
+    {
+      "name": "left_finger_base_link",
+      "mesh": "finger_base_link",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "left_finger_cover_link",
+      "mesh": "finger_cover_link",
+      "color": [
+        0.501960784313725,
+        0.501960784313725,
+        0.501960784313725,
+        1.0
+      ]
+    },
+    {
+      "name": "left_finger_tip_link",
+      "mesh": "fingertip_standard_link",
+      "color": [
+        0.250980392156863,
+        0.250980392156863,
+        0.250980392156863,
+        1.0
+      ]
+    },
+    {
+      "name": "left_inner_proximal_finger_link",
+      "mesh": "inner_proximal_finger_link",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "right_outer_proximal_finger_link",
+      "mesh": "outer_proximal_finger_link",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "right_finger_base_link",
+      "mesh": "finger_base_link",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "right_finger_cover_link",
+      "mesh": "finger_cover_link",
+      "color": [
+        0.501960784313725,
+        0.501960784313725,
+        0.501960784313725,
+        1.0
+      ]
+    },
+    {
+      "name": "right_finger_tip_link",
+      "mesh": "fingertip_standard_link",
+      "color": [
+        0.250980392156863,
+        0.250980392156863,
+        0.250980392156863,
+        1.0
+      ]
+    },
+    {
+      "name": "right_inner_proximal_finger_link",
+      "mesh": "inner_proximal_finger_link",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "name": "body_joint",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "body_link",
+      "localPosition": [
+        -0.0,
+        0.0503000000000003,
+        0.0
+      ],
+      "localRotation": [
+        0.7071067811865488,
+        0.0,
+        0.0,
+        -0.7071067811865464
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": 0.0,
+      "lower": -1.5708,
+      "upper": 1.5708
+    },
+    {
+      "name": "finger_joint",
+      "type": "revolute",
+      "parent": "body_link",
+      "child": "left_outer_proximal_finger_link",
+      "localPosition": [
+        -0.0,
+        -0.0238499999999955,
+        0.0849999999999914
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        -0.7071067811865488,
+        -0.7071067811865464
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": 1.0,
+      "lower": 0.0,
+      "upper": 1.1928
+    },
+    {
+      "name": "left_finger_base_link",
+      "type": "continuous",
+      "parent": "left_outer_proximal_finger_link",
+      "child": "left_finger_base_link",
+      "localPosition": [
+        0.00419999999758666,
+        0.0,
+        0.0798896739261193
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": -1.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "left_finger_cover_joint",
+      "type": "continuous",
+      "parent": "left_finger_base_link",
+      "child": "left_finger_cover_link",
+      "localPosition": [
+        0.00664999999999995,
+        0.0,
+        0.01155
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": 1.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "left_finger_tip_joint",
+      "type": "fixed",
+      "parent": "left_finger_base_link",
+      "child": "left_finger_tip_link",
+      "localPosition": [
+        0.0196000000048173,
+        0.0,
+        0.0479000000000002
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        -0.7071067811865451,
+        -0.7071067811865499
+      ],
+      "axis": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "multiplier": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "left_inner_proximal_finger_joint",
+      "type": "continuous",
+      "parent": "body_link",
+      "child": "left_inner_proximal_finger_link",
+      "localPosition": [
+        -0.0,
+        -0.0105499999999994,
+        0.1081
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        -0.7071067811865488,
+        -0.7071067811865464
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": 1.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "right_outer_proximal_finger_joint",
+      "type": "revolute",
+      "parent": "body_link",
+      "child": "right_outer_proximal_finger_link",
+      "localPosition": [
+        -0.0,
+        0.0237500000000128,
+        0.0850000000000254
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        0.7071067811865488,
+        -0.7071067811865464
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": 1.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "right_finger_base_joint",
+      "type": "continuous",
+      "parent": "right_outer_proximal_finger_link",
+      "child": "right_finger_base_link",
+      "localPosition": [
+        0.00419999999760181,
+        0.0,
+        0.0798896739260845
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": -1.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "right_finger_cover_joint",
+      "type": "continuous",
+      "parent": "right_finger_base_link",
+      "child": "right_finger_cover_link",
+      "localPosition": [
+        0.00665,
+        0.0,
+        0.01155
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": 1.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "right_finger_tip_joint",
+      "type": "fixed",
+      "parent": "right_finger_base_link",
+      "child": "right_finger_tip_link",
+      "localPosition": [
+        0.0196,
+        0.0,
+        0.0479
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        -0.7071080798594735,
+        -0.7071054825112363
+      ],
+      "axis": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "multiplier": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "name": "right_inner_proximal_finger_joint",
+      "type": "continuous",
+      "parent": "body_link",
+      "child": "right_inner_proximal_finger_link",
+      "localPosition": [
+        -0.0,
+        0.0104500000000006,
+        0.1081
+      ],
+      "localRotation": [
+        -0.0,
+        0.0,
+        0.7071067811865488,
+        -0.7071067811865464
+      ],
+      "axis": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "multiplier": 1.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ]
+}
